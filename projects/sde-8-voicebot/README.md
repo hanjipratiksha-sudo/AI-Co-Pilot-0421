@@ -82,6 +82,7 @@ projects/sde-8-voicebot/
 │   └── context-and-reasoning.spec.ts # Jest unit & integration tests
 ├── jest.config.js
 ├── package.json
+├── package-lock.json                 # Locked dependency tree for deterministic npm ci
 └── tsconfig.json
 ```
 
@@ -93,11 +94,12 @@ projects/sde-8-voicebot/
 - Node.js (v18 or v20 LTS recommended)
 - npm
 
-### Installation
+### Installation (Reproducible CI Install)
 ```bash
 cd projects/sde-8-voicebot
-npm install
+npm ci
 ```
+*(Or `npm install` for development)*
 
 ### Build & Typecheck
 ```bash
